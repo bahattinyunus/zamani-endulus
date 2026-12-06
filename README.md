@@ -461,3 +461,7 @@ xdg-open index.html
 ## Lisans
 
 Bu külliyat, araştırmacıların, akademisyenlerin, öğrencilerin ve meraklıların açık erişimine sunulmak üzere [MIT Lisansı](LICENSE) ile mühürlenmiştir.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
